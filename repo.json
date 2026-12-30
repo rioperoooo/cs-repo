@@ -1,0 +1,8 @@
+{
+  "name": "Repo Captain",
+  "description": "Ekstensi Cloudstream saya",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/rioperoooo/cs-repo/builds/plugins.json"
+  ]
+}
