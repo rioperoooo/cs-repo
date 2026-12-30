@@ -42,8 +42,7 @@ subprojects {
     }
 
     android {
-        namespace = "com.example"
-
+        namespace = "com.rioperoooo.cloudstream"
         defaultConfig {
             minSdk = 21
             compileSdkVersion(35)
