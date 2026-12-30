@@ -7,15 +7,14 @@
         "status": 1,
         "language": "id",
         "authors": [
-            "Cloudburst",
-            "Luna712"
+            "rioperoooo"
         ],
         "tvTypes": [
             "Movie"
         ],
         "version": 1,
         "internalName": "ExampleProvider",
-        "description": "Lorem ipsum",
+        "description": "Video resmi Muse Indonesia.",
         "url": "https://raw.githubusercontent.com/rioperoooo/cs-repo/builds/ExampleProvider.cs3",
         "name": "ExampleProvider"
     }
