@@ -1,21 +1,27 @@
 [
     {
-        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
+        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png",
+        "jarFileSize": 43748,
+        "fileHash": "sha256-2829c1352702758f712808238ea6e1efb46e9864b99d448e85a74f7efb8e6d04",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/rioperoooo/cs-repo",
-        "fileSize": 7311,
+        "fileSize": 12838,
         "status": 1,
         "language": "id",
         "authors": [
             "rioperoooo"
         ],
         "tvTypes": [
-            "Movie"
+            "Other",
+            "Live",
+            "TvSeries"
         ],
         "version": 1,
-        "internalName": "ExampleProvider",
-        "description": "Video resmi Muse Indonesia.",
-        "url": "https://raw.githubusercontent.com/rioperoooo/cs-repo/builds/ExampleProvider.cs3",
-        "name": "ExampleProvider"
+        "internalName": "MuseIndonesiaProvider",
+        "jarUrl": "https://raw.githubusercontent.com/rioperoooo/cs-repo/builds/MuseIndonesiaProvider.jar",
+        "description": "Video resmi Muse Indonesia",
+        "url": "https://raw.githubusercontent.com/rioperoooo/cs-repo/builds/MuseIndonesiaProvider.cs3",
+        "name": "MuseIndonesiaProvider",
+        "jarHash": "sha256-15a1f195c44ba8f69f4932c90f418b9c22d7a816a0b488746dd91b77ab6adce2"
     }
 ]
